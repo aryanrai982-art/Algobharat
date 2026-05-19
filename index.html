@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algo Bharat | Premium AI Automated Trading</title>
+<link href="[https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap)" rel="stylesheet">
+<link rel="stylesheet" href="[https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+<style>
+:root {
+--dark-blue: #071225;
+--navy: #0B1F3A;
+--gold: #F5C542;
+--white: #FFFFFF;
+--gray: #BFC7D5;
+--glass: rgba(255, 255, 255, 0.05);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: radial-gradient(circle at top right, #1a2a44, var(--dark-blue)); color: var(--white); overflow-x: hidden; }
+/* Navbar */
+nav { position: fixed; width: 100%; padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; background: rgba(7, 18, 37, 0.8); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.nav-links a { color: var(--white); text-decoration: none; margin-left: 25px; font-size: 0.9rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--gold); }
+/* Hero */
+.hero { padding: 180px 5% 100px; text-align: center; position: relative; }
+.hero h1 { font-size: 3.5rem; margin-bottom: 20px; line-height: 1.2; }
+.hero h1 span { color: var(--gold); }
+.btn-cta { background: linear-gradient(45deg, var(--gold), #ffcc33); color: var(--dark-blue); padding: 18px 40px; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-block; transition: 0.3s; border: none; cursor: pointer; box-shadow: 0 0 20px rgba(245, 197, 66, 0.3); }
+.btn-cta:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(245, 197, 66, 0.5); }
+/* Glass Cards */
+.glass-card { background: var(--glass); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 30px; transition: 0.3s; }
+.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; padding: 50px 5%; }
+.price-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+/* Notifications */
+#notification-popup { position: fixed; bottom: 30px; right: 30px; background: var(--navy); border: 1px solid var(--gold); padding: 15px; border-radius: 12px; display: none; z-index: 999; animation: slideIn 0.5s; }
+@keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
+/* Footer */
+footer { background: var(--navy); padding: 50px 5%; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+@media (max-width: 768px) { .hero h1 { font-size: 2.2rem; } }
+</style>
+</head>
+<body>
+<nav>
+<div style="font-weight: 800; font-size: 1.5rem; color: var(--gold);">ALGO BHARAT</div>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#pricing">Pricing</a>
+<a href="#demo">Demo</a>
+</div>
+</nav>
+<section class="hero">
+<h1>India’s Powerful AI Trading Platform for <span>Automated Trading</span></h1>
+<p style="color: var(--gray); font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px;">Connect your demat account and let AI place trades automatically using advanced strategies and built-in risk management.</p>
+<a href="#demo" class="btn-cta">Book Free Live Demo</a>
+</section>
+<section id="pricing">
+<h2 style="text-align: center; margin-bottom: 50px;">Choose Your Edge</h2>
+<div class="pricing-grid">
+<div class="glass-card price-card"><h3>Algo Buddy</h3><p style="color: var(--gold);">₹12,900/month</p></div>
+<div class="glass-card price-card"><h3>Algo Plus</h3><p style="color: var(--gold);">₹19,000/month</p></div>
+<div class="glass-card price-card" style="border: 1px solid var(--gold);"><h3>Elite AI Premium</h3><p style="color: var(--gold);">₹55,000/month</p><span style="background: var(--gold); color: var(--dark-blue); padding: 2px 8px; font-size: 0.7rem; border-radius: 4px;">MOST PREMIUM</span></div>
+</div>
+</section>
+<section id="demo" style="padding: 100px 5%; background: rgba(255,255,255,0.02);">
+<h2 style="text-align: center; margin-bottom: 30px;">Book Free Live Demo</h2>
+<form style="max-width: 500px; margin: 0 auto;">
+<input type="text" placeholder="Full Name" style="width: 100%; padding: 15px; margin-bottom: 15px; border-radius: 8px; border: none;">
+<input type="email" placeholder="Email Address" style="width: 100%; padding: 15px; margin-bottom: 15px; border-radius: 8px; border: none;">
+<button class="btn-cta" style="width: 100%;">Get Started Now</button>
+</form>
+</section>
+<div id="notification-popup"></div>
+<a href="#" style="position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 25px; z-index: 999;"><i class="fab fa-whatsapp"></i></a>
+<footer>
+<p style="color: var(--gray);">Disclaimer: Trading involves risk. Past performance does not guarantee future results.</p>
+<p style="margin-top: 10px;">© 2026 Algo Bharat. All Rights Reserved.</p>
+</footer>
+<script>
+const msgs = ["Rajesh from Mumbai just joined.", "Priya from Delhi booked a demo.", "Arjun from Chennai just joined Elite."];
+const popup = document.getElementById('notification-popup');
+setInterval(() => {
+popup.style.display = 'block';
+popup.innerText = msgs[Math.floor(Math.random() * msgs.length)];
+setTimeout(() => popup.style.display = 'none', 3000);
+}, 7000);
+</script>
+</body>
+</html>
+	
